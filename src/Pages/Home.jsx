@@ -7,7 +7,7 @@ import "aos/dist/aos.css";
 
 const Home = () => {
   const [text] = useTypewriter({
-    words: ["Fresh Graduate", "Front-End Enthusiast"],
+    words: ["Web Developer", "Front-End Enthusiast"],
     loop: {},
   });
 
